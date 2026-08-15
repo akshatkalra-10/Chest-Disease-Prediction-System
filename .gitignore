@@ -1,0 +1,43 @@
+# Python Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# TensorFlow & Model Binaries
+*.h5
+*.pb
+*.ckpt
+*.keras
+models/*.h5
+
+# Datasets & Zip Files
+dataset/
+chest_xray/
+*.zip
+*.tar.gz
+
+# Uploads & Temporary Folders
+uploads/
+temp/
+result/
+colab file/
+scratch/
+
+# IDE & System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Environment & Logs
+.env
+*.log
+logs/

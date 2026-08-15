@@ -1,0 +1,16 @@
+# Backend Dependencies for Chest X-Ray Prediction System (Python 3.12 Compatible)
+
+# Web Framework
+Flask>=3.0.0
+flask-cors>=4.0.0
+Werkzeug>=3.0.1
+
+# Deep Learning
+tensorflow>=2.16.0
+
+# Image & Data Processing
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# Utilities
+python-dotenv>=1.0.0
