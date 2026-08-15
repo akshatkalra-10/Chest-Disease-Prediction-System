@@ -84,6 +84,6 @@ To train or fine-tune the model on Google Colab with GPU acceleration, use the p
 
 ## 📄 License
 
-MIT License — Created by [SinghAnsh07](https://github.com/SinghAnsh07).
+MIT License — Created by [akshatkalra-10](https://github.com/akshatkalra-10).
 # Chest-Disease-Prediction-System
 
